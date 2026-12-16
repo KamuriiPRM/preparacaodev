@@ -22,7 +22,7 @@ Página pessoal de links (@pereiragbrl) para usar como cartão de visitas online
 
 | 📱 Mobile (tema escuro) | 💻 PC (tema claro) |
 | :---: | :---: |
- <img src="./assets/mobile-dark.png" alt="Mobile" height="400" /> | <img src="./assets/desktop-light.png" alt="PC" width="520" /> |
+| <img src="./assets/mobile-dark.png" alt="Mobile" height="400" /> | <img src="./assets/desktop-light.png" alt="PC" width="520" /> |
 
 ## 📝 Licença
 

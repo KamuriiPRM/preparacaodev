@@ -1,3 +1,8 @@
+
+<p align="center"> GBPLinks </p>  
+
+<p align="center"> Meu associador de links gratuito, feito a mão e com muito carinho por mim, como o início da minha trajetória sendo DEV </p>
+
 <p align="center">
   <img src="./assets/desktop-dark.png" alt="Preview do site em PC e mobile" />
 </p>

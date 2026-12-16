@@ -26,6 +26,7 @@
 
 body {
   background: var(--bg-url);
+  min-height: 100vh;
 }
 
 body * {
@@ -34,7 +35,8 @@ body * {
 }
 
 #container {
-  width: 480px;
+  width: 100%;
+  max-width: 480px;
   margin: 56px auto 0 auto;
 }
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./screenshots/preview.png" alt="Preview do site em PC e mobile" />
+  <img src="./assets/desktop-dark.png" alt="Preview do site em PC e mobile" />
 </p>
 
 ## 🚀 Tecnologias
@@ -22,7 +22,7 @@ Página pessoal de links (@pereiragbrl) para usar como cartão de visitas online
 
 | 📱 Mobile (tema claro) | 💻 PC (tema escuro) |
 | :---: | :---: |
-| <img src="./screenshots/mobile.png" alt="Mobile" height="400" /> | <img src="./screenshots/desktop.png" alt="PC" width="520" /> |
+ <img src="./assets/mobile-dark.png" alt="Mobile" height="400" />  <img src="./assets/desktop-light.png" alt="PC" width="520" /> 
 
 ## 📝 Licença
 
@@ -30,4 +30,4 @@ Esse projeto está sob a licença MIT.
 
 ---
 
-Feito por kAMURII 👋
+MADE by kAMURII, 2027

@@ -1,5 +1,5 @@
 
-<h1 align="center"><strong>GBPLinks</strong></h1>  
+<h1 align="center"><strong>GBPLinks (GABRIEL PEREIRA LINKS) </strong></h1>  
 
 <p align="center"> Meu associador de links gratuito, feito a mão e com muito carinho por mim, como o início da minha trajetória sendo DEV </p>
 

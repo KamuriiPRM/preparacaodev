@@ -1,5 +1,5 @@
 
-<p align="center"> GBPLinks </p>  
+<p align="center"><strong>GBPLinks</strong></p>  
 
 <p align="center"> Meu associador de links gratuito, feito a mão e com muito carinho por mim, como o início da minha trajetória sendo DEV </p>
 
